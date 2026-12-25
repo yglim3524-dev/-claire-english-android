@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'ClaireEnglish_Android_APK_Build_Ready.zip'
+      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 permissions:
   contents: read
