@@ -4,6 +4,7 @@ on:
     paths:
       - 'ClaireEnglish_Android_APK_Build_Ready.zip'
       - '.github/workflows/build-apk.yml'
+      - 'README.md'
   workflow_dispatch:
 permissions:
   contents: read
